@@ -1,4 +1,4 @@
-# QQAllInOne
+# QQAllInOne（QQ彩虹糖）
 
 `local.qqallinone.control` 20.0（iphoneos-arm64e）的源码与构建材料，由“飘散的烟”工作记录整理。
 
